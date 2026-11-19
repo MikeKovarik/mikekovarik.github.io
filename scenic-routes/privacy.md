@@ -1,6 +1,6 @@
 # Scenic Routes — Privacy Policy
 
-Effective date: 18 November 2026
+Effective date: 19 November 2026
 
 This policy covers the Scenic Routes app for iOS and Android ("the app"). The app is made by
 Michal Kovařík, an individual developer, who is the data controller under the GDPR.
@@ -50,11 +50,11 @@ media, it downloads public files directly from:
   a time, in the background on Wi-Fi or when you open a place whose details are missing. A request
   names only a kind of place, never the place you are viewing. An offline download includes these
   files and one photo per place, which the app then requests from the photo hosts listed below.
-- **Statens vegvesen** (vegvesen.no): roadside webcam images and video streams
-  and, in development and preview builds, nationwide road closure messages, geometry and
-  stretch status (`traffic-info.atlas.vegvesen.no` and `fjelloverganger-backend.atlas.vegvesen.no`).
-  Those builds keep the last download on the device and request updates after you enable the layer
-  or use the update button. Those requests cover all of Norway and contain no device location.
+- **Statens vegvesen** (vegvesen.no): roadside webcam images and video streams, and nationwide
+  road closure messages, geometry and stretch status (`traffic-info.atlas.vegvesen.no` and
+  `fjelloverganger-backend.atlas.vegvesen.no`). The app keeps the last download on the device and
+  requests updates after you enable the road closure layer or use the update button. These requests
+  cover all of Norway and contain no device location.
 - **Nasjonale turistveger** (nasjonaleturistveger.no): photos
 - **Norges nasjonalparker** (norgesnasjonalparker.no): photos of national parks, protected areas
   and visitor centres
