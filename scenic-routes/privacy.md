@@ -1,6 +1,6 @@
 # Scenic Routes — Privacy Policy
 
-Effective date: 19 November 2026
+Effective date: 20 November 2026
 
 This policy covers the Scenic Routes app for iOS and Android ("the app"). The app is made by
 Michal Kovařík, an individual developer, who is the data controller under the GDPR.
@@ -64,12 +64,14 @@ media, it downloads public files directly from:
   citybreak.com, visithelgeland.com, visitbodo.com)
 - **Mapillary**, a Meta company (mapillary.com): street-level photos near the place or route
   you are viewing. The request contains the coordinates of that place, never your own location.
+- **MET Norway** (api.met.no): the weather forecast for the place you are viewing. The request
+  contains the coordinates of that place, never your own location.
 - **Vimeo** (vimeo.com): films about a place, loaded in Vimeo's own player when you open one
 - **stavechurch.com**: visitor information for stave churches
 - **Esri** (arcgisonline.com): satellite imagery, only while that map option is on or a 3D
   route preview is playing
-- **OpenFreeMap** (openfreemap.org): a more detailed online base map, only while that map
-  option is on
+- **OpenFreeMap** (openfreemap.org): a more detailed online base map, while that map option is
+  on, and on the Android Auto car screen whenever the phone has a connection
 - **Amazon Web Services** (s3.amazonaws.com): public elevation data, only while 3D terrain or
   hillshading is on or a 3D route preview is playing
 - **Expo** (expo.dev): a check for app updates at launch. The request contains the app
