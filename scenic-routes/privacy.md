@@ -1,6 +1,6 @@
 # Scenic Routes — Privacy Policy
 
-Effective date: 20 November 2026
+Effective date: 23 November 2026
 
 This policy covers the Scenic Routes app for iOS and Android ("the app"). The app is made by
 Michal Kovařík, an individual developer, who is the data controller under the GDPR.
@@ -17,20 +17,25 @@ Contact: kenr.mk@gmail.com
 
 - Your settings: theme, map options and which map layers are shown.
 - The routes and places you marked as visited.
+- Points you added, on the Android Auto screen or in "My points" on your phone: their position, type and time, and for a point added on the Android Auto screen the accuracy of that position and the direction the car was travelling.
 - Optional offline map downloads and their versions, including place details and one photo per
   place, and the most recently fetched webcam status and toll information.
 - Place details (descriptions and photo lists) the app downloaded, kept so they read offline.
 
 The app keeps these settings and records on your device. The Export button in Settings writes
-your visited list to a file and lets you choose where to share it. Uninstalling the app clears
+your visited list to a file, and "Export captured points" does the same for the points you added;
+you choose where to share either file. Uninstalling the app clears
 these settings, records and downloads.
 
 ## Location
 
 The app asks permission to use your location while the app is open. Your location is used only
 on your device: to show your position on the map (including on the Android Auto screen) and to
-sort and measure the places near you. It is not stored, not sent to me, and not shared with
-anyone else. The app never uses your location in the background. You can withdraw the
+sort and measure the places near you. It is not sent to me and not shared with anyone else. It
+is stored only when you add a point: with "Create point" on the Android Auto screen (that position,
+the direction of travel, its type and the time) or in "My points" on your phone, where a new point
+starts at your position until you move it. These points are saved on your phone and leave it only
+when you export them. The app never uses your location in the background. You can withdraw the
 permission at any time in your device settings.
 
 ## Servers the app contacts
