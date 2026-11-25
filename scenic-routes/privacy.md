@@ -1,6 +1,6 @@
 # Scenic Routes — Privacy Policy
 
-Effective date: 23 November 2026
+Effective date: 25 November 2026
 
 This policy covers the Scenic Routes app for iOS and Android ("the app"). The app is made by
 Michal Kovařík, an individual developer, who is the data controller under the GDPR.
@@ -44,8 +44,10 @@ The app bundles its base map, routes and many places. To show additional layers,
 media, it downloads public files directly from:
 
 - **The Scenic Routes server**: road closures, nationwide weather observations, webcam status and
-  toll information gathered from Statens vegvesen, webcam and toll-road map tiles, plus OpenStreetMap tiles for tunnels, drinking
-  water, dump stations and lighthouses. Streaming tile requests reveal the area of the map you are viewing. An offline
+  toll information gathered from Statens vegvesen, webcam and toll-road map tiles, plus OpenStreetMap tiles for tunnels, toilets, water, dump stations,
+  outdoor amenities, campsites and lighthouses. Streaming tile requests reveal the area of the map you are viewing.
+  Opening a place also requests the amenity tiles around it, and Nearby's toilet filter requests them around the places
+  near your location, so those requests reveal that area too. An offline
   download requests all of these tiles for the country you select. The app checks your network
   type on the device so existing downloads update only on Wi-Fi. Weather requests contain no
   station ID, viewed place or device location. Webcam status requests contain no camera ID or location.
