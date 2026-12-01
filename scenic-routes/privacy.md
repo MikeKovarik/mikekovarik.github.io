@@ -1,6 +1,6 @@
 # Scenic Routes — Privacy Policy
 
-Effective date: 25 November 2026
+Effective date: 1 December 2026
 
 This policy covers the Scenic Routes app for iOS and Android ("the app"). The app is made by
 Michal Kovařík, an individual developer, who is the data controller under the GDPR.
@@ -44,8 +44,12 @@ The app bundles its base map, routes and many places. To show additional layers,
 media, it downloads public files directly from:
 
 - **The Scenic Routes server**: road closures, nationwide weather observations, webcam status and
-  toll information gathered from Statens vegvesen, webcam and toll-road map tiles, plus OpenStreetMap tiles for tunnels, toilets, water, dump stations,
-  outdoor amenities, campsites and lighthouses. Streaming tile requests reveal the area of the map you are viewing.
+  toll information gathered from Statens vegvesen, webcam and toll-road map tiles, OpenStreetMap tiles for tunnels, toilets, water, dump stations,
+  outdoor amenities, campsites and lighthouses, plus parking, picnic site and photo-spot tiles. A map layer you switch on
+  is downloaded once for all of Norway and kept on the device; while it downloads, the app streams its tiles, and
+  streaming tile requests reveal the area of the map you are viewing. A kept layer is updated only on Wi-Fi and deleted
+  after you have left it off for 30 days. The road closure list covers all of Norway, contains no device location, and
+  the last one is kept on the device for use offline.
   Opening a place also requests the amenity tiles around it, and Nearby's toilet filter requests them around the places
   near your location, so those requests reveal that area too. An offline
   download requests all of these tiles for the country you select. The app checks your network
@@ -57,11 +61,8 @@ media, it downloads public files directly from:
   a time, in the background on Wi-Fi or when you open a place whose details are missing. A request
   names only a kind of place, never the place you are viewing. An offline download includes these
   files and one photo per place, which the app then requests from the photo hosts listed below.
-- **Statens vegvesen** (vegvesen.no): roadside webcam images and video streams, and nationwide
-  road closure messages, geometry and stretch status (`traffic-info.atlas.vegvesen.no` and
-  `fjelloverganger-backend.atlas.vegvesen.no`). The app keeps the last download on the device and
-  requests updates after you enable the road closure layer or use the update button. These requests
-  cover all of Norway and contain no device location.
+- **Statens vegvesen** (vegvesen.no): roadside webcam images and video streams. The app no longer
+  requests road closures from Statens vegvesen; they come from the Scenic Routes server.
 - **Nasjonale turistveger** (nasjonaleturistveger.no): photos
 - **Norges nasjonalparker** (norgesnasjonalparker.no): photos of national parks, protected areas
   and visitor centres
