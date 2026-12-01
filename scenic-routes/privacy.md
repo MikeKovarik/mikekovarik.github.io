@@ -46,9 +46,10 @@ media, it downloads public files directly from:
 - **The Scenic Routes server**: road closures, nationwide weather observations, webcam status and
   toll information gathered from Statens vegvesen, webcam and toll-road map tiles, OpenStreetMap tiles for tunnels, toilets, water, dump stations,
   outdoor amenities, campsites and lighthouses, plus parking, picnic site and photo-spot tiles. A map layer you switch on
-  is downloaded once for all of Norway and kept on the device; while it downloads, the app streams its tiles, and
-  streaming tile requests reveal the area of the map you are viewing. A kept layer is updated only on Wi-Fi and deleted
-  after you have left it off for 30 days. The road closure list covers all of Norway, contains no device location, and
+  is downloaded for all of Norway and kept on the device. While it downloads, the app streams its tiles, and
+  streaming tile requests reveal the area of the map you are viewing. On Android, layers enabled by default on the
+  car map can download automatically on Wi-Fi. A kept layer is updated only on Wi-Fi and deleted after 30 days of
+  being off on both maps. The road closure list covers all of Norway, contains no device location, and
   the last one is kept on the device for use offline.
   Opening a place also requests the amenity tiles around it, and Nearby's toilet filter requests them around the places
   near your location, so those requests reveal that area too. An offline
