@@ -1,6 +1,6 @@
 # Scenic Routes — Privacy Policy
 
-Effective date: 1 December 2026
+Effective date: 2 December 2026
 
 This policy covers the Scenic Routes app for iOS and Android ("the app"). The app is made by
 Michal Kovařík, an individual developer, who is the data controller under the GDPR.
@@ -30,9 +30,10 @@ these settings, records and downloads.
 ## Location
 
 The app asks permission to use your location while the app is open. Your location is used only
-on your device: to show your position on the map (including on the Android Auto screen) and to
-sort and measure the places near you. It is not sent to me and not shared with anyone else. It
-is stored only when you add a point: with "Create point" on the Android Auto screen (that position,
+on your device to show your position on the map (including on the Android Auto screen), to sort and
+measure the places near you, and to find the closest point on a route when you choose that navigation
+option. The app passes the chosen destination to your navigation app. The app stores your device
+location only when you add a point with "Create point" on the Android Auto screen (that position,
 the direction of travel, its type and the time) or in "My points" on your phone, where a new point
 starts at your position until you move it. These points are saved on your phone and leave it only
 when you export them. The app never uses your location in the background. You can withdraw the
