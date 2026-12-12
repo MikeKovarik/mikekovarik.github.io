@@ -1,6 +1,6 @@
 # Scenic Routes — Privacy Policy
 
-Effective date: 2 December 2026
+Effective date: 3 December 2026
 
 This policy covers the Scenic Routes app for iOS and Android ("the app"). The app is made by
 Michal Kovařík, an individual developer, who is the data controller under the GDPR.
@@ -63,6 +63,9 @@ media, it downloads public files directly from:
   a time, in the background on Wi-Fi or when you open a place whose details are missing. A request
   names only a kind of place, never the place you are viewing. An offline download includes these
   files and one photo per place, which the app then requests from the photo hosts listed below.
+  While a ferry quay's page is open, the app requests that quay's departures (scheduled times and
+  cancellations gathered from Statens vegvesen) every minute, and its ferry traffic messages when the road
+  closure list says it has any; these requests name the quay you are viewing.
 - **Statens vegvesen** (vegvesen.no): roadside webcam images and video streams. The app no longer
   requests road closures from Statens vegvesen; they come from the Scenic Routes server.
 - **Nasjonale turistveger** (nasjonaleturistveger.no): photos
@@ -74,6 +77,8 @@ media, it downloads public files directly from:
   citybreak.com, visithelgeland.com, visitbodo.com)
 - **Mapillary**, a Meta company (mapillary.com): street-level photos near the place or route
   you are viewing. The request contains the coordinates of that place, never your own location.
+- **Entur** (api.entur.io): live ferry departure times, every minute while a ferry quay's page is
+  open. The request contains that quay's stop ID, never your own location.
 - **MET Norway** (api.met.no): the weather forecast for the place you are viewing. The request
   contains the coordinates of that place, never your own location.
 - **Vimeo** (vimeo.com): films about a place, loaded in Vimeo's own player when you open one
