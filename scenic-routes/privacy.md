@@ -52,12 +52,15 @@ media, it downloads public files directly from:
   toll information gathered from Statens vegvesen, webcam and toll-road map tiles, OpenStreetMap tiles for tunnels, toilets, water, dump stations,
   outdoor amenities, campsites and lighthouses, plus parking, picnic site and photo-spot tiles. A map layer you switch on
   is downloaded for all of Norway and kept on the device. While it downloads, the app streams its tiles, and
-  streaming tile requests reveal the area of the map you are viewing. On Android, layers enabled by default on the
-  car map can download automatically on Wi-Fi. A kept layer is updated only on Wi-Fi and deleted after 30 days of
-  being off on both maps. The road closure list covers all of Norway, contains no device location, and
+  streaming tile requests reveal the area of the map you are viewing. The layers with places on them, except
+  photo spots, download by themselves on Wi-Fi, so that a place's page can list what is near it, also offline; they
+  stay on the device. On Android, other layers enabled by default on the car map can download automatically on Wi-Fi
+  too. A kept layer is updated only on Wi-Fi; any other layer than those that download by themselves is deleted after
+  30 days of being off on both maps. The road closure list covers all of Norway, contains no device location, and
   the last one is kept on the device for use offline.
-  Opening a place also requests the amenity tiles around it, and Nearby's toilet filter requests them around the places
-  near your location, so those requests reveal that area too. An offline
+  Until those layers are on the device, opening a place requests the tiles around it (amenities, parking, webcams,
+  campsites, lighthouses and similar), and Nearby's toilet filter requests them around the places near your location,
+  so those requests reveal that area too. An offline
   download requests all of these tiles for the country you select. The app checks your network
   type on the device so existing downloads update only on Wi-Fi. Weather requests contain no
   station ID, viewed place or device location. Webcam status requests contain no camera ID or location.
