@@ -1,6 +1,6 @@
 # Scenic Routes — Privacy Policy
 
-Effective date: 3 December 2026
+Effective date: 23 December 2026
 
 This policy covers the Scenic Routes app for iOS and Android ("the app"). The app is made by
 Michal Kovařík, an individual developer, who is the data controller under the GDPR.
@@ -26,6 +26,10 @@ The app keeps these settings and records on your device. The Export button in Se
 your visited list to a file, and "Export captured points" does the same for the points you added;
 you choose where to share either file. Uninstalling the app clears
 these settings, records and downloads.
+
+If you turned on your phone's own backup, it can save your visited list and the points you added to your
+Google account (Android) or iCloud (iPhone), and copy them to a new phone. That backup is between you and
+Google or Apple; the app's maker never receives it.
 
 ## Location
 
